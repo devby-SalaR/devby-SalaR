@@ -1,16 +1,50 @@
-## Hi there 👋
+[English](README.md) | [فارسی](README.fa.md)
 
-<!--
-**devby-SalaR/devby-SalaR** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi, I'm SalaR 👋
 
-Here are some ideas to get you started:
+Software developer interested in technology and turning ideas into real products.
+I focus on web development, practical tools, and automation, and I'm always learning and experimenting with new technologies.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 💻 Languages & Technologies
+
+**Programming Languages**
+`HTML` `CSS` `JavaScript` `TypeScript` `PHP` `SQL`
+
+**Frameworks & Platforms**
+`React` `Node.js` `WordPress` `Cloudflare Workers`
+
+---
+
+## 🛠️ Development Areas
+
+- 🌐 Frontend Development
+- ⚙️ Backend Development
+- 🎨 Design & UI/UX
+- 🤖 Automation & Telegram Bots
+
+## 🔍 Other Interests
+
+- Artificial Intelligence
+- Industrial Automation
+- Software Engineering
+- Creative Problem Solving
+
+---
+
+## 🚀 Featured Projects
+
+Coming soon...
+
+---
+
+## 💭 Philosophy
+
+*"Ideas become valuable when they turn into something real."*
+
+Always learning, building, and experimenting.
+
+---
+
+Developed by SalaR.
