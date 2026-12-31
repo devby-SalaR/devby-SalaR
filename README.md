@@ -35,7 +35,9 @@ I focus on web development, practical tools, and automation, and I'm always lear
 
 ## 🚀 Featured Projects
 
-Coming soon...
+## 🚀 Featured Projects
+
+- **[NobatYar](https://github.com/devby-SalaR/Nobatyar)** — Online appointment booking for small Iranian businesses. Persian RTL, Jalali dates, Cloudflare Workers + D1.
 
 ---
 
